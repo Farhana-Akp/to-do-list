@@ -1,0 +1,90 @@
+
+body{
+  
+
+    background-image:url("e2aa8c325b57390de122c691379827db.jpg");
+    margin: 0;
+         font-family: Arial, Helvetica, sans-serif; 
+         
+}
+.main
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.box 
+{
+   
+     width: 500px;
+    min-height: 350px;
+    padding: 20px;
+    border: 2px solid rgb(239, 238, 238);
+    border-radius: 10px;
+    background-color: rgb(13, 13, 13);
+}
+.taskbox
+{
+    width: 460px;
+    height: 10px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+
+
+}
+
+.buttoninprogress
+{
+    margin-left: 100px;
+    background-color: chocolate;
+}
+
+
+
+#textarea
+{
+    margin-top: 20px;
+    margin-left: 20%;
+        font-size: 20px;
+
+}
+.text
+{
+    font-style: italic;
+}
+
+button
+{
+        font-size: 20px;
+        cursor: pointer;
+
+}
+#todolist
+{
+    font-style: italic;
+    font-size: 20px;
+    padding: 20px;
+    text-align: center;
+    
+}
+#importentlist
+{
+}
+#id
+{
+   margin-left: 45%;
+}
+
+h1{
+
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    color: darkorange;
+    font-size: 40px;
+}
+
